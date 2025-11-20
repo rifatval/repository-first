@@ -5,6 +5,18 @@ public class User {
     private String password;
     private String role;
 
+    public void setRole(String role) {
+        this.role = role;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    public void setUserName(String userName) {
+        this.userName = userName;
+    }
+
     // Определяем конструктор
     public User() {}
     public User(String userName, String password, String role) {
